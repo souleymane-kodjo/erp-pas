@@ -1,0 +1,2575 @@
+{
+  "regions": [
+    {
+      "code": "RG-01",
+      "nom": "Dakar",
+      "departements": [
+        {
+          "nom": "Rufisque",
+          "nbCommunes": 8,
+          "communes": [
+            "Bambilor",
+            "Bargny",
+            "Diamniadio",
+            "Rufisque Est",
+            "Sangalkam",
+            "Sébikotane",
+            "Tivaouane Peulh",
+            "Yenne"
+          ],
+          "nbCommissions": 8
+        }
+      ],
+      "nbDepartements": 1,
+      "nbCommissions": 8
+    },
+    {
+      "code": "RG-02",
+      "nom": "Diourbel",
+      "departements": [
+        {
+          "nom": "Bambey",
+          "nbCommunes": 12,
+          "communes": [
+            "Baba Garage",
+            "Bambey",
+            "Dinguiraye",
+            "Gawane",
+            "Keur Samba Kane",
+            "Lambaye Pey",
+            "Ndangalma",
+            "Ndondol",
+            "Ngogom",
+            "Ngoye",
+            "Réfane",
+            "Thiakhar"
+          ],
+          "nbCommissions": 12
+        },
+        {
+          "nom": "Diourbel",
+          "nbCommunes": 12,
+          "communes": [
+            "Dankh Séne",
+            "Diourbel",
+            "Gade Escale",
+            "Keur Ngalgou",
+            "Ndindy",
+            "Ndoulo",
+            "Ngohé",
+            "Patar",
+            "Taïba Moutoupha",
+            "Tocky Gare",
+            "Touba Lappe",
+            "Touré Mbonde"
+          ],
+          "nbCommissions": 12
+        },
+        {
+          "nom": "Mbacké",
+          "nbCommunes": 19,
+          "communes": [
+            "Dalla Ngabou",
+            "Darou Nahim",
+            "Darou Salam Typ",
+            "Dendeye Gouy gui",
+            "Kael",
+            "Kérémbaye",
+            "Madina",
+            "Mbacke",
+            "Missirah",
+            "Ndioumane",
+            "Nghayes",
+            "Sadio",
+            "Taiba Tieckene",
+            "Taif",
+            "Touba Bellel",
+            "Touba Bogo",
+            "Touba Fall",
+            "Touba Mboul",
+            "Touba Mosquée"
+          ],
+          "nbCommissions": 19
+        }
+      ],
+      "nbDepartements": 3,
+      "nbCommissions": 43
+    },
+    {
+      "code": "RG-03",
+      "nom": "Fatick",
+      "departements": [
+        {
+          "nom": "Fatick",
+          "nbCommunes": 19,
+          "communes": [
+            "Diakhao",
+            "Diaoulé",
+            "Diarrere",
+            "Diofior",
+            "Diouroup",
+            "Djilass",
+            "Fatick",
+            "Fimela",
+            "Kérémbaye",
+            "Loul Sessene",
+            "Mbellacadiao",
+            "Ndiop",
+            "Ngayokheme",
+            "Niakhar",
+            "Palmarin Facao",
+            "Patar",
+            "Samba dia",
+            "Tattaguine",
+            "Thiaré Ndialgui"
+          ],
+          "nbCommissions": 19
+        },
+        {
+          "nom": "Foundiougne",
+          "nbCommunes": 19,
+          "communes": [
+            "Bassoul",
+            "Diagane Barka",
+            "Dionewar",
+            "Diossong",
+            "Djilor",
+            "Djirnda",
+            "Foundiougne",
+            "Karang poste",
+            "Keur Saloum  Diané",
+            "Keur Samba Gueye",
+            "Mbam",
+            "Ndiaye Ndiaye Wolof",
+            "Ngoul Ngoul",
+            "Niasséne",
+            "Nioro Alassane Tall",
+            "Passy",
+            "Sokone",
+            "Soum",
+            "Toubacouta"
+          ],
+          "nbCommissions": 19
+        },
+        {
+          "nom": "Gossas",
+          "nbCommunes": 6,
+          "communes": [
+            "Colobane",
+            "Gossas",
+            "Mbar",
+            "Ndiéné lagane",
+            "Ouadiour",
+            "Patar Lia"
+          ],
+          "nbCommissions": 6
+        }
+      ],
+      "nbDepartements": 3,
+      "nbCommissions": 44
+    },
+    {
+      "code": "RG-04",
+      "nom": "Kaffrine",
+      "departements": [
+        {
+          "nom": "Birkelane",
+          "nbCommunes": 8,
+          "communes": [
+            "Birkelane",
+            "Diamal",
+            "Keur Mbouki",
+            "Mabo",
+            "Mbeuleup",
+            "Ndiognick",
+            "Ségré Gatta",
+            "Touba Mbella"
+          ],
+          "nbCommissions": 8
+        },
+        {
+          "nom": "Kaffrine",
+          "nbCommunes": 9,
+          "communes": [
+            "Boulel",
+            "Diamagadio",
+            "Diokoul Mbelbouck",
+            "Gniby",
+            "Kaffrine",
+            "Kahi",
+            "Kathiote",
+            "Médinatoul Salam II",
+            "Nganda"
+          ],
+          "nbCommissions": 9
+        },
+        {
+          "nom": "Koungheul",
+          "nbCommunes": 9,
+          "communes": [
+            "Fass Thiéckéne",
+            "Gainth Pathé",
+            "Ida Mouride",
+            "Koungheul",
+            "Lour Escale",
+            "Maka Yop",
+            "Massirah Wadéne",
+            "Ribot Escale",
+            "Saly Escale"
+          ],
+          "nbCommissions": 9
+        },
+        {
+          "nom": "Malem Hodar",
+          "nbCommunes": 7,
+          "communes": [
+            "Darou Minam II",
+            "Dianké Souf",
+            "Khelcom",
+            "Malem Hoddar",
+            "Ndiobéne Samba Lama",
+            "Ndioum Ngainth",
+            "Sagna"
+          ],
+          "nbCommissions": 7
+        }
+      ],
+      "nbDepartements": 4,
+      "nbCommissions": 33
+    },
+    {
+      "code": "RG-05",
+      "nom": "Kaolack",
+      "departements": [
+        {
+          "nom": "Guinguinéo",
+          "nbCommunes": 12,
+          "communes": [
+            "Dara Mboss",
+            "Fass",
+            "Gagnick",
+            "Guinguineo",
+            "Khelcom",
+            "Mbadakhoune",
+            "Mboss",
+            "Ndiago",
+            "Ngathie Naoude",
+            "Nguelou",
+            "Ourour",
+            "Panal Wolof"
+          ],
+          "nbCommissions": 12
+        },
+        {
+          "nom": "Kaolack",
+          "nbCommunes": 16,
+          "communes": [
+            "Dya",
+            "Gandiaye",
+            "Kahone",
+            "Kaolack",
+            "Keur Baka",
+            "Keur Socé",
+            "Koumbal",
+            "Latmingué",
+            "Ndiaffate",
+            "Ndiébel",
+            "Ndiédieng",
+            "Ndoffane",
+            "Ngothie",
+            "Sibassor",
+            "Thiaré",
+            "Thiomby"
+          ],
+          "nbCommissions": 16
+        },
+        {
+          "nom": "Nioro du Rip",
+          "nbCommunes": 18,
+          "communes": [
+            "Dabaly",
+            "Darou Salam",
+            "Gainte Kaye",
+            "Kayemor",
+            "Keur Maba Diakhou",
+            "Keur Madiabel",
+            "Keur Mandongo",
+            "Médina Sabakh",
+            "Ndiba Ndiayéne",
+            "Ndienghéne Malobé",
+            "Ndramé Escale",
+            "Ngayéne Sabakh",
+            "Nioro",
+            "Paoskoto",
+            "Porokhane",
+            "Taiba Niasséne",
+            "Thiaréne Alassane",
+            "Wack Ngouna"
+          ],
+          "nbCommissions": 18
+        }
+      ],
+      "nbDepartements": 3,
+      "nbCommissions": 46
+    },
+    {
+      "code": "RG-06",
+      "nom": "Kolda",
+      "departements": [
+        {
+          "nom": "Kolda",
+          "nbCommunes": 38,
+          "communes": [
+            "Awataba",
+            "Bagadadji",
+            "Coumanbouré Maoundé",
+            "Coumbacara",
+            "Dabo",
+            "Darsalame Thierno",
+            "Dialambéré",
+            "Dianguet Copet",
+            "Diankancounda",
+            "Diassina",
+            "Diatouman",
+            "Dioulacolon",
+            "Guiré Yoro Bocar",
+            "Ibrahima Nima",
+            "Kamboua",
+            "Kampissa",
+            "Kolda",
+            "Koumanbouré Maoundé",
+            "Linguéto",
+            "Mampatim",
+            "Médina Alpha Sadou",
+            "Médina Chérif",
+            "Médina El hadji",
+            "Salikégné",
+            "Sanka",
+            "Saré Bidji",
+            "Saré Kanta",
+            "Saré Kédiang",
+            "Saré Niyel",
+            "Saré Samba Thica",
+            "Saré Yoba Diégua",
+            "Sinthiang El hadji Saliou",
+            "Talto Diégua",
+            "Tankato Escale",
+            "Temento Samba",
+            "Thietty",
+            "Thiewal Lao",
+            "Thiéwlé"
+          ],
+          "nbCommissions": 38
+        },
+        {
+          "nom": "Médina Yoro Foulah",
+          "nbCommunes": 24,
+          "communes": [
+            "Badion",
+            "Bignarabé",
+            "Bourouco",
+            "Dinguiraye",
+            "Fafacourou",
+            "Fass Ndieguene",
+            "Goudouro",
+            "Hamdalhi Samba Mbaye",
+            "Koel Nioro",
+            "Koulinto",
+            "Kéréwane",
+            "Linguédjié",
+            "Marakissa",
+            "Mbane",
+            "Medina Mandakh",
+            "Médina Yoro Foulah",
+            "Ndorna",
+            "Ngoudourou",
+            "Niaming",
+            "Pata",
+            "Sinthiang Lathiri",
+            "Soudou Welly",
+            "Tankonfara",
+            "Touba Khélimane"
+          ],
+          "nbCommissions": 24
+        },
+        {
+          "nom": "Vélingara",
+          "nbCommunes": 14,
+          "communes": [
+            "Bonconto",
+            "Diaobé Kabendou",
+            "Kandia",
+            "Kandiaye",
+            "Kounkané",
+            "Linkering",
+            "Médina Gounass",
+            "Némataba",
+            "Pakour",
+            "Paroumba",
+            "Saré Coly Sallé",
+            "Sinthiang Koundara",
+            "Vélingara",
+            "Wassadou"
+          ],
+          "nbCommissions": 14
+        }
+      ],
+      "nbDepartements": 3,
+      "nbCommissions": 76
+    },
+    {
+      "code": "RG-07",
+      "nom": "Kédougou",
+      "departements": [
+        {
+          "nom": "Kédougou",
+          "nbCommunes": 9,
+          "communes": [
+            "Afia Pont",
+            "Bandafassi",
+            "Dimboli",
+            "Dindéfélo",
+            "Fongolimbi",
+            "Kédougou",
+            "Ninéfécha",
+            "Niéménéké",
+            "Tomboronkoto"
+          ],
+          "nbCommissions": 9
+        },
+        {
+          "nom": "Salémata",
+          "nbCommunes": 8,
+          "communes": [
+            "Dakatély",
+            "Dar Salam",
+            "Ethiolo",
+            "Kéwoye",
+            "Missirah",
+            "Oubadji",
+            "Salémata",
+            "Thiankoye"
+          ],
+          "nbCommissions": 8
+        },
+        {
+          "nom": "Saraya",
+          "nbCommunes": 7,
+          "communes": [
+            "Bembou",
+            "Khossanto",
+            "Madina Baffé",
+            "Missira Sirimana",
+            "Nafadji",
+            "Sabodala",
+            "Saraya"
+          ],
+          "nbCommissions": 7
+        }
+      ],
+      "nbDepartements": 3,
+      "nbCommissions": 24
+    },
+    {
+      "code": "RG-08",
+      "nom": "Louga",
+      "departements": [
+        {
+          "nom": "Kébémer",
+          "nbCommunes": 19,
+          "communes": [
+            "Bandégne",
+            "Darou Marnane",
+            "Darou Mousty",
+            "Diokoul Ndiawrigne",
+            "Guéoul",
+            "Kab Gaye",
+            "Kanéne Ndiobe",
+            "Kébémer",
+            "Loro",
+            "Mbacké Cajor",
+            "Mbadiane",
+            "Ndande",
+            "Ndoyenne",
+            "Ngourane Oualof",
+            "Saggatta Gueth",
+            "Sam Yabal",
+            "Thiolom Fall",
+            "Thiéppe",
+            "Touba Mérina"
+          ],
+          "nbCommissions": 19
+        },
+        {
+          "nom": "Linguère",
+          "nbCommunes": 20,
+          "communes": [
+            "Affé",
+            "Barkédji",
+            "Boulal",
+            "Dahra",
+            "Dodji",
+            "Déali",
+            "Déaly",
+            "Gassane",
+            "Kamb",
+            "Labgar",
+            "Linguère",
+            "Mbeuleukhé",
+            "Mboula",
+            "Ouarkhokh",
+            "Sagatta Djolof",
+            "Tessékéré",
+            "Thiamène Pass",
+            "Thiargny",
+            "Thièl",
+            "Yang Yang"
+          ],
+          "nbCommissions": 20
+        },
+        {
+          "nom": "Louga",
+          "nbCommunes": 18,
+          "communes": [
+            "Coki",
+            "Gandé",
+            "Guet Ardo",
+            "Kelle Gueye",
+            "Keur Momar Sarr",
+            "Koki",
+            "Leona",
+            "Louga commune",
+            "Mbediene",
+            "Ndiagne",
+            "Nguer Malal",
+            "Ngueune Sarr",
+            "Nguidile",
+            "Niomre",
+            "Pete Ouarack",
+            "Sakal",
+            "Syer",
+            "Thiaméne Cayor"
+          ],
+          "nbCommissions": 18
+        }
+      ],
+      "nbDepartements": 3,
+      "nbCommissions": 57
+    },
+    {
+      "code": "RG-09",
+      "nom": "Matam",
+      "departements": [
+        {
+          "nom": "Kanel",
+          "nbCommunes": 15,
+          "communes": [
+            "Aoure",
+            "Bokiladji",
+            "Dembacane",
+            "Diella",
+            "Ganguel",
+            "Gouriky Coliabé",
+            "Hamady Ounare",
+            "Hornoldé",
+            "Kanel",
+            "Ndendory",
+            "Odobéré",
+            "Orkadiere",
+            "Ouro Sidy",
+            "Seme",
+            "Waounde"
+          ],
+          "nbCommissions": 15
+        },
+        {
+          "nom": "Matam",
+          "nbCommunes": 20,
+          "communes": [
+            "Agname",
+            "Bokidiawé",
+            "Boynadji",
+            "Dabia",
+            "Dial",
+            "Diamel",
+            "Dondou",
+            "Doumnga Rindiaw",
+            "Koundel",
+            "Matam",
+            "Nabadji",
+            "Ndiaffane Bélithindé",
+            "Ndouloumadji Dembé",
+            "Ndouloumadji Funébé",
+            "Nguidjilone",
+            "Ogo",
+            "Oréfondé",
+            "Sinthiou Diamdior",
+            "Sinthiou Mogo",
+            "Woudourou"
+          ],
+          "nbCommissions": 20
+        },
+        {
+          "nom": "Ranérou",
+          "nbCommunes": 5,
+          "communes": [
+            "Lougré Thiolly",
+            "Oudallaye",
+            "Ranérou",
+            "Velingara",
+            "Velingara Ferlo"
+          ],
+          "nbCommissions": 5
+        }
+      ],
+      "nbDepartements": 3,
+      "nbCommissions": 40
+    },
+    {
+      "code": "RG-10",
+      "nom": "Saint-Louis",
+      "departements": [
+        {
+          "nom": "Dagana",
+          "nbCommunes": 32,
+          "communes": [
+            "3PRD",
+            "Bokhol",
+            "Colonat",
+            "Dagana",
+            "Deby-Tiguet",
+            "Diama",
+            "Diawar",
+            "Gae",
+            "Gamou Thillé",
+            "Kassack Nord",
+            "Kassack Sud",
+            "Keur Mbaye",
+            "Kher",
+            "Kheune",
+            "Mbagam",
+            "Mbane",
+            "Mboundoum",
+            "Médina Mountaga",
+            "Nadiél",
+            "Ndioungue",
+            "Ndombo",
+            "Ndombo Thiago",
+            "Ngao",
+            "Ngnith",
+            "Niasséne",
+            "Polo",
+            "Richard-Toll",
+            "Ronkh",
+            "Ross-Bethio",
+            "Savoigne",
+            "Thiagar",
+            "Wassoul"
+          ],
+          "nbCommissions": 32
+        },
+        {
+          "nom": "Podor",
+          "nbCommunes": 22,
+          "communes": [
+            "Aere Lao",
+            "Cas-Cas",
+            "Dara Haleybé",
+            "Diomandou",
+            "Dodel",
+            "Fanaye",
+            "Galoya",
+            "Gamadji Saré",
+            "Guédé Chantier",
+            "Guédé Village",
+            "Médina Ndiathbé",
+            "Ndiawar",
+            "Ndioum",
+            "Ngane",
+            "Nianga-Guia-Donaye",
+            "Podor",
+            "Pété",
+            "Taredji",
+            "Thillé Boubacar",
+            "Thillé-Thiewlé",
+            "Thioubalél",
+            "Walaldé"
+          ],
+          "nbCommissions": 22
+        },
+        {
+          "nom": "Saint-Louis",
+          "nbCommunes": 5,
+          "communes": [
+            "Fass Ngom",
+            "Gandon",
+            "Mpal",
+            "Ndiawdoune",
+            "Ndiebene Gandiol"
+          ],
+          "nbCommissions": 5
+        }
+      ],
+      "nbDepartements": 3,
+      "nbCommissions": 59
+    },
+    {
+      "code": "RG-11",
+      "nom": "Sédhiou",
+      "departements": [
+        {
+          "nom": "Bounkiling",
+          "nbCommunes": 18,
+          "communes": [
+            "Boghal",
+            "Bona",
+            "Bounkiling",
+            "Darsalam Mady Mbaye",
+            "Dator",
+            "Diacounda",
+            "Diallocounda",
+            "Diambati",
+            "Diaroumé",
+            "Djinany",
+            "Faoune",
+            "Inor",
+            "Kandion Mangana",
+            "MadinaWandifa",
+            "Ndiamacouta",
+            "Ndiamalathiel",
+            "SaréAlkaly",
+            "Tankon"
+          ],
+          "nbCommissions": 18
+        },
+        {
+          "nom": "Goudomp",
+          "nbCommunes": 15,
+          "communes": [
+            "Baghère",
+            "Diattacounda",
+            "Dioudoubou",
+            "Djibanar",
+            "Goudomp",
+            "Kaour",
+            "Karantaba",
+            "Kolibantang",
+            "Mangaroungou",
+            "Niagha",
+            "Samine Escale",
+            "Simbandi Balante",
+            "Simbandi Brassou",
+            "Tanaff",
+            "Yarang Balante"
+          ],
+          "nbCommissions": 15
+        },
+        {
+          "nom": "Sédhiou",
+          "nbCommunes": 15,
+          "communes": [
+            "Bambali",
+            "Bemet Bidjini",
+            "Boussimballo",
+            "Com. Sedhiou",
+            "Diannah Ba",
+            "Diannah Malary",
+            "Diendé",
+            "Djibabouya",
+            "Djirédji",
+            "Koussy",
+            "Marsassoum",
+            "Oudoucar",
+            "Sakar",
+            "Same Kanta",
+            "Sansamba"
+          ],
+          "nbCommissions": 15
+        }
+      ],
+      "nbDepartements": 3,
+      "nbCommissions": 48
+    },
+    {
+      "code": "RG-12",
+      "nom": "Tambacounda",
+      "departements": [
+        {
+          "nom": "Bakel",
+          "nbCommunes": 12,
+          "communes": [
+            "Bakel",
+            "Ballou",
+            "Bélé",
+            "Diawara",
+            "Gathiary",
+            "Kidira",
+            "Moudéry",
+            "Médina Foulbé",
+            "Ngabou",
+            "Sadatou",
+            "St Fissa",
+            "Toumboura"
+          ],
+          "nbCommissions": 12
+        },
+        {
+          "nom": "Goudiry",
+          "nbCommunes": 15,
+          "communes": [
+            "Bala",
+            "Bani Israel",
+            "Boutoucoufara",
+            "Boynguel Bamba",
+            "Dianke Makha",
+            "Dougue",
+            "Goudiry",
+            "Goumbayel",
+            "Koar",
+            "Komoti",
+            "Kothiary",
+            "Koulor",
+            "Koussan",
+            "Sinthiou Bocar Aly",
+            "Sinthiou Mamadou Boubou"
+          ],
+          "nbCommissions": 15
+        },
+        {
+          "nom": "Koumpentoum",
+          "nbCommunes": 17,
+          "communes": [
+            "Bamba Thialene",
+            "Darou Salam 1",
+            "Diam-Diam",
+            "Kaba",
+            "Kahene",
+            "Koumpentoum",
+            "Kouthia Gaidy",
+            "Kouthiaba Wolof",
+            "Loumby",
+            "Loumby Travaux",
+            "Maleme Niani",
+            "Mereto",
+            "Ndame",
+            "Pass Koto",
+            "Patoulane",
+            "Payar",
+            "Touba Khitmatoulaye"
+          ],
+          "nbCommissions": 17
+        },
+        {
+          "nom": "Tambacounda",
+          "nbCommunes": 18,
+          "communes": [
+            "Botou",
+            "Darou Salam",
+            "Dawady",
+            "Dialocoto",
+            "Fadyacounda",
+            "Gouloumbou",
+            "Kalibrom",
+            "Koussanar",
+            "Maka",
+            "Missirah",
+            "Ndoga Babacar",
+            "Neteboulou",
+            "ST Maleme",
+            "Syllame",
+            "Tambacounda",
+            "Touba Belel",
+            "Touba Fall",
+            "Wouro Seno"
+          ],
+          "nbCommissions": 18
+        }
+      ],
+      "nbDepartements": 4,
+      "nbCommissions": 62
+    },
+    {
+      "code": "RG-13",
+      "nom": "Thiès",
+      "departements": [
+        {
+          "nom": "Mbour",
+          "nbCommunes": 13,
+          "communes": [
+            "Diass",
+            "Fissel",
+            "Joal",
+            "Malicounda",
+            "Mbour",
+            "Ndiaganiao",
+            "Ngaparou",
+            "Nguekhokh",
+            "Nguenienne",
+            "Sandiara",
+            "Sessene",
+            "Sindia",
+            "Thiadiaye"
+          ],
+          "nbCommissions": 13
+        },
+        {
+          "nom": "Thiès",
+          "nbCommunes": 13,
+          "communes": [
+            "Diender",
+            "Fandene",
+            "Kayar",
+            "Keur Moussa",
+            "Khombole",
+            "Ndéyéne Sirakh",
+            "Ngoundiane",
+            "Notto Diobass",
+            "Pout",
+            "Tassette",
+            "Thienaba",
+            "Thies Nord",
+            "Touba Toul"
+          ],
+          "nbCommissions": 13
+        },
+        {
+          "nom": "Tivaouane",
+          "nbCommunes": 18,
+          "communes": [
+            "Cherif Lo",
+            "Darou Khoudoss",
+            "Koul",
+            "Mbayene",
+            "Mboro",
+            "Mekhe",
+            "Meouane",
+            "Merina Dakhar",
+            "Mont Rolland",
+            "Ngandiouf",
+            "Niakhene",
+            "Notto Gouye Diama",
+            "Pambal",
+            "Pekesse",
+            "Pire Goureye",
+            "Taiba Ndiaye",
+            "Thilmakha",
+            "Tivaouane"
+          ],
+          "nbCommissions": 18
+        }
+      ],
+      "nbDepartements": 3,
+      "nbCommissions": 44
+    },
+    {
+      "code": "RG-14",
+      "nom": "Ziguinchor",
+      "departements": [
+        {
+          "nom": "Bignona",
+          "nbCommunes": 20,
+          "communes": [
+            "Balinghore",
+            "Bignona",
+            "Coubalan",
+            "Diegoune",
+            "Diouloulou",
+            "Djibidione",
+            "Djinaky",
+            "Kafountine",
+            "Karthiack",
+            "Kataba1",
+            "Mangagoulack",
+            "Mlomp",
+            "Niamone",
+            "Oulampane",
+            "Ouonck",
+            "Sindian",
+            "Suelle",
+            "Tendouck",
+            "Tenghori",
+            "Thionck Essyl"
+          ],
+          "nbCommissions": 20
+        },
+        {
+          "nom": "Oussouye",
+          "nbCommunes": 7,
+          "communes": [
+            "Cabrousse",
+            "Diemering",
+            "Loudia Ouolof",
+            "Mlomp",
+            "Oukout",
+            "Oussouye",
+            "Santiaba Mandiack"
+          ],
+          "nbCommissions": 7
+        },
+        {
+          "nom": "Ziguinchor",
+          "nbCommunes": 6,
+          "communes": [
+            "Adéane",
+            "Boutoupa Camaracounda",
+            "Enampore",
+            "Niaguis",
+            "Nyassia",
+            "Ziguinchor"
+          ],
+          "nbCommissions": 6
+        }
+      ],
+      "nbDepartements": 3,
+      "nbCommissions": 33
+    }
+  ],
+  "intrants": [
+    {
+      "type_intrant": "Engrais",
+      "categorie": "DAP",
+      "variete": "DAP",
+      "variete_id": 2,
+      "code_variete": "2DAP"
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "DSP",
+      "variete": "DSP",
+      "variete_id": 3,
+      "code_variete": "2DSP"
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "Engrais",
+      "variete": "AMENDEMENT ORGANIQUE SOLIDE (P. HORT.)",
+      "variete_id": 149,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "Engrais",
+      "variete": "ENGRAIS FOLIAIRE",
+      "variete_id": 148,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "Engrais",
+      "variete": "ENGRAIS ORGANIQUE SOLIDE",
+      "variete_id": 146,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "Engrais",
+      "variete": "ENGRAIS ORGANIQUE SOLIDE (P. HORT.)",
+      "variete_id": 147,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "Engrais",
+      "variete": "Phosphate naturel",
+      "variete_id": 349,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "NPK",
+      "variete": "NPK",
+      "variete_id": 9,
+      "code_variete": "NPK"
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "NPK",
+      "variete": "NPK 06-20-10",
+      "variete_id": 4,
+      "code_variete": "062010"
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "NPK",
+      "variete": "NPK 09-23-30",
+      "variete_id": 5,
+      "code_variete": "092330"
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "NPK",
+      "variete": "NPK 10-10-20",
+      "variete_id": 6,
+      "code_variete": "101010"
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "NPK",
+      "variete": "NPK 10-10-20 HO",
+      "variete_id": 228,
+      "code_variete": "10 10 20 (P. Hort)"
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "NPK",
+      "variete": "NPK 15-10-10",
+      "variete_id": 7,
+      "code_variete": "151010"
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "NPK",
+      "variete": "NPK 15-15-15",
+      "variete_id": 8,
+      "code_variete": "151515"
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "NPK",
+      "variete": "NPK BULK 15-10-10",
+      "variete_id": 10,
+      "code_variete": "151010"
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "TOSS-GUI",
+      "variete": "TOSS-GUI",
+      "variete_id": 11,
+      "code_variete": "11TG"
+    },
+    {
+      "type_intrant": "Engrais",
+      "categorie": "UREE",
+      "variete": "UREE",
+      "variete_id": 1,
+      "code_variete": "1UR"
+    },
+    {
+      "type_intrant": "Herbicides",
+      "categorie": "Herbicide",
+      "variete": "ALLIGATOR",
+      "variete_id": 123,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Herbicides",
+      "categorie": "Herbicide",
+      "variete": "EUREKA",
+      "variete_id": 124,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Herbicides",
+      "categorie": "Herbicide",
+      "variete": "GLYPHOSATE",
+      "variete_id": 121,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Herbicides",
+      "categorie": "Herbicide",
+      "variete": "IKOKADIGNE",
+      "variete_id": 122,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Herbicides",
+      "categorie": "Herbicide",
+      "variete": "OXADIAZON",
+      "variete_id": 119,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Herbicides",
+      "categorie": "Herbicide",
+      "variete": "PROPANIL",
+      "variete_id": 117,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Herbicides",
+      "categorie": "Herbicide",
+      "variete": "RUND UP",
+      "variete_id": 120,
+      "code_variete": "-"
+    },
+    {
+      "type_intrant": "Herbicides",
+      "categorie": "Herbicide",
+      "variete": "WEEDON",
+      "variete_id": 118,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Materiels",
+      "categorie": "Materiel agricole",
+      "variete": "Bateuse",
+      "variete_id": 135,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Materiels",
+      "categorie": "Materiel agricole",
+      "variete": "Broyeur",
+      "variete_id": 129,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Materiels",
+      "categorie": "Materiel agricole",
+      "variete": "Charrue",
+      "variete_id": 131,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Materiels",
+      "categorie": "Materiel agricole",
+      "variete": "houes",
+      "variete_id": 133,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Materiels",
+      "categorie": "Materiel agricole",
+      "variete": "Motoculteur",
+      "variete_id": 125,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Materiels",
+      "categorie": "Materiel agricole",
+      "variete": "Pompe",
+      "variete_id": 127,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Materiels",
+      "categorie": "Materiel agricole",
+      "variete": "Sémoirs",
+      "variete_id": 134,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Materiels",
+      "categorie": "Materiel agricole",
+      "variete": "Tarière",
+      "variete_id": 126,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Materiels",
+      "categorie": "Materiel agricole",
+      "variete": "Tracteur",
+      "variete_id": 130,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Materiels",
+      "categorie": "Materiel agricole",
+      "variete": "Varan",
+      "variete_id": 128,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "FONIO",
+      "variete": "FONIO",
+      "variete_id": 145,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "MANIOC",
+      "variete": "MANIOC",
+      "variete_id": 143,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "PASTEQUE",
+      "variete": "PASTEQUE",
+      "variete_id": 144,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Plan de Palmier",
+      "variete": "Plan de Palmier",
+      "variete_id": 300,
+      "code_variete": "Plan de Palmier"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "28-206",
+      "variete_id": 1111,
+      "code_variete": "28206"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "55-33",
+      "variete_id": 12,
+      "code_variete": "5533"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "55 437",
+      "variete_id": 324,
+      "code_variete": "55437"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "57-313",
+      "variete_id": 14,
+      "code_variete": "57313"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "57-422",
+      "variete_id": 15,
+      "code_variete": "57422"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "69-101",
+      "variete_id": 16,
+      "code_variete": "69101"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "73-00",
+      "variete_id": 17,
+      "code_variete": "7300"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "73-27",
+      "variete_id": 19,
+      "code_variete": "7377"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "73-28",
+      "variete_id": 18,
+      "code_variete": "7328"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "73-33",
+      "variete_id": 21,
+      "code_variete": "73-33"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "73 9-11",
+      "variete_id": 20,
+      "code_variete": "73911"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "776-A",
+      "variete_id": 22,
+      "code_variete": "776A"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "78 937",
+      "variete_id": 23,
+      "code_variete": "78937"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "ARACHIDE BASE",
+      "variete_id": 323,
+      "code_variete": "BASEA"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "Arachide écrémé",
+      "variete_id": 26,
+      "code_variete": "aecreme"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "Arachide R1",
+      "variete_id": 322,
+      "code_variete": "R2"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "Arachides R2",
+      "variete_id": 24,
+      "code_variete": "r2"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "Arachides R3",
+      "variete_id": 25,
+      "code_variete": "r3"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "AUTRES VARIÉTÉS DECORTIQUEES CONTROLEES",
+      "variete_id": 326,
+      "code_variete": "5542A"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "FLEURE 11",
+      "variete_id": 27,
+      "code_variete": "fleure11"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "GC 8-35",
+      "variete_id": 28,
+      "code_variete": "GC8-35"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "GH 119-20",
+      "variete_id": 30,
+      "code_variete": "GH11920"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "PC 79-79",
+      "variete_id": 31,
+      "code_variete": "PC79-79"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "SRV 1-19",
+      "variete_id": 29,
+      "code_variete": "SRV119"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "SUNUGAL",
+      "variete_id": 500,
+      "code_variete": "SUNUGAL"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "tosset",
+      "variete_id": 501,
+      "code_variete": "tossette"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "VARIETE 55 437 DECORTIQUEE CONTROLEE",
+      "variete_id": 325,
+      "code_variete": "5542"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences d arachide",
+      "variete": "XXX55-347",
+      "variete_id": 13,
+      "code_variete": "55347"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mais",
+      "variete": "DOO MER",
+      "variete_id": 37,
+      "code_variete": "dm"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mais",
+      "variete": "Early Thaï (ancien)",
+      "variete_id": 502,
+      "code_variete": "ET"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mais",
+      "variete": "Gaawnaa",
+      "variete_id": 39,
+      "code_variete": "gaawnaa"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mais",
+      "variete": "Goor Yomboul",
+      "variete_id": 41,
+      "code_variete": "gy"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mais",
+      "variete": "Jaboot",
+      "variete_id": 40,
+      "code_variete": "jaboot"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mais",
+      "variete": "MAÏS CERTIFIÉ",
+      "variete_id": 432,
+      "code_variete": "mce"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mais",
+      "variete": "MAÏS HYBRIDE",
+      "variete_id": 430,
+      "code_variete": "maieh"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mais",
+      "variete": "NOOR 96",
+      "variete_id": 36,
+      "code_variete": "nr"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mais",
+      "variete": "OBATAMPA",
+      "variete_id": 33,
+      "code_variete": "110T"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mais",
+      "variete": "R1",
+      "variete_id": 43,
+      "code_variete": "r1"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mais",
+      "variete": "Sooror",
+      "variete_id": 38,
+      "code_variete": "Sooror"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mais",
+      "variete": "SWAN",
+      "variete_id": 34,
+      "code_variete": "SWAN"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mais",
+      "variete": "Xeweul Gi",
+      "variete_id": 35,
+      "code_variete": "XG"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mais",
+      "variete": "Yaayi Seex",
+      "variete_id": 42,
+      "code_variete": "ys"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mil",
+      "variete": "GAWANE",
+      "variete_id": 115,
+      "code_variete": "gaw"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mil",
+      "variete": "IBV 8001",
+      "variete_id": 111,
+      "code_variete": "SWAN"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mil",
+      "variete": "IBV 8004",
+      "variete_id": 112,
+      "code_variete": "XG"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mil",
+      "variete": "IBV 8402",
+      "variete_id": 113,
+      "code_variete": "110T"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mil",
+      "variete": "ISMI94 07",
+      "variete_id": 114,
+      "code_variete": "is"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mil",
+      "variete": "MIL HYBRIDE",
+      "variete_id": 1160,
+      "code_variete": "mhybride"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mil",
+      "variete": "SOUNA 3",
+      "variete_id": 110,
+      "code_variete": "souna"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de mil",
+      "variete": "THIALACK 2",
+      "variete_id": 116,
+      "code_variete": "thi"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de niébé",
+      "variete": "AERLY TAIE",
+      "variete_id": 46,
+      "code_variete": "XG"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de niébé",
+      "variete": "AERLY TAIE ANCIEN",
+      "variete_id": 461,
+      "code_variete": "XG"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de niébé",
+      "variete": "MELAKH",
+      "variete_id": 44,
+      "code_variete": "110T"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de niébé",
+      "variete": "MOUGNE",
+      "variete_id": 45,
+      "code_variete": "SWAN"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de niébé",
+      "variete": "NIÉBÉ CERTIFIÉ",
+      "variete_id": 462,
+      "code_variete": "XG"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de niébé",
+      "variete": "NIEBE FOURRAGERE CERTIFIE",
+      "variete_id": 460,
+      "code_variete": "NFF"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Anais",
+      "variete_id": 47,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Anais28",
+      "variete_id": 48,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Colomba 28—35 ",
+      "variete_id": 285,
+      "code_variete": "Colomba2835 "
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Colomba 28—55",
+      "variete_id": 287,
+      "code_variete": "Colomba2855"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Colomba 35—55",
+      "variete_id": 286,
+      "code_variete": "Colomba3555"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Daifla",
+      "variete_id": 279,
+      "code_variete": "Daifla"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Daifla 28—35 ",
+      "variete_id": 2791,
+      "code_variete": "daifla"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Daifla 28—55",
+      "variete_id": 2793,
+      "code_variete": "Daifla"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Daifla 35—55",
+      "variete_id": 2792,
+      "code_variete": "Daifla"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "DOUNIA",
+      "variete_id": 49,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "DOUNIA 28/55",
+      "variete_id": 50,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "EL BEIDA 35/60",
+      "variete_id": 57,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "EL BEIDA 60/65",
+      "variete_id": 58,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Galina",
+      "variete_id": 281,
+      "code_variete": "galina"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Galina 28-35",
+      "variete_id": 2811,
+      "code_variete": "galina"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Galina 28—55",
+      "variete_id": 2813,
+      "code_variete": "galina"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Galina 35—55",
+      "variete_id": 2812,
+      "code_variete": "galina"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "HZA 28-55",
+      "variete_id": 2844,
+      "code_variete": "HZA55"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "HZA 28-55",
+      "variete_id": 2842,
+      "code_variete": "HZA25"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "KENZA",
+      "variete_id": 55,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "KENZA 28/55",
+      "variete_id": 56,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Libra 28—35 ",
+      "variete_id": 288,
+      "code_variete": "Libra2835 "
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Libra 28—55 ",
+      "variete_id": 290,
+      "code_variete": "Libra2855 "
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Libra 35—55 ",
+      "variete_id": 289,
+      "code_variete": "Libra3555 "
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Lilia",
+      "variete_id": 282,
+      "code_variete": "lilia"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Lilia 28-35",
+      "variete_id": 2822,
+      "code_variete": "lilia28"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Lilia 28-55",
+      "variete_id": 2823,
+      "code_variete": "lilia55"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Maldive",
+      "variete_id": 5261,
+      "code_variete": "Maldive"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Maldive 28-35",
+      "variete_id": 5262,
+      "code_variete": "Maldive"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Maldive 28-55",
+      "variete_id": 5264,
+      "code_variete": "Maldive"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Maldive 35-55",
+      "variete_id": 5263,
+      "code_variete": "Maldive"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Memphis 28-35",
+      "variete_id": 291,
+      "code_variete": "Memphis2835"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Memphis 28-55",
+      "variete_id": 293,
+      "code_variete": "Memphis28-55"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Memphis 35-55",
+      "variete_id": 292,
+      "code_variete": "Memphis35-55"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Mondial",
+      "variete_id": 527,
+      "code_variete": "mondial"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Mondial 28-35",
+      "variete_id": 528,
+      "code_variete": "mondial"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Mondial 28-55",
+      "variete_id": 530,
+      "code_variete": "mondial"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Mondial 35-55",
+      "variete_id": 529,
+      "code_variete": "mondial"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Nadia",
+      "variete_id": 283,
+      "code_variete": "nadia"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Nadia 28-35",
+      "variete_id": 2831,
+      "code_variete": "nadia"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Nadia 28-55",
+      "variete_id": 2833,
+      "code_variete": "nadia"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Nadia 35-55",
+      "variete_id": 2832,
+      "code_variete": "nadia"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Naima",
+      "variete_id": 277,
+      "code_variete": "Naima"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Naima 28—35 ",
+      "variete_id": 2771,
+      "code_variete": "naima"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Naima 28—55",
+      "variete_id": 2773,
+      "code_variete": "naima"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Naima 35—55",
+      "variete_id": 2772,
+      "code_variete": "naima"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "panamera",
+      "variete_id": 522,
+      "code_variete": "panemra"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Panamera 28-35",
+      "variete_id": 523,
+      "code_variete": "panemra"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Panamera 28-55",
+      "variete_id": 526,
+      "code_variete": "panemra"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Panamera 35-55",
+      "variete_id": 5251,
+      "code_variete": "panemra"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Panamera 35-55",
+      "variete_id": 524,
+      "code_variete": "panemra"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Sada",
+      "variete_id": 284,
+      "code_variete": "sada"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Sagita 28-35",
+      "variete_id": 294,
+      "code_variete": "sagita2835"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Sagita 28-55",
+      "variete_id": 296,
+      "code_variete": "sagita2855"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Sagita 35-55",
+      "variete_id": 295,
+      "code_variete": "sagita355"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Sahel",
+      "variete_id": 278,
+      "code_variete": "Sahel"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Sahel 28—35 ",
+      "variete_id": 2781,
+      "code_variete": "Sahel"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Sahel 28—55",
+      "variete_id": 2783,
+      "code_variete": "Sahel"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Sahel 35—55",
+      "variete_id": 2782,
+      "code_variete": "Sahel"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "SIFRA 28-35",
+      "variete_id": 2820,
+      "code_variete": "Sifra28"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "SIFRA 28-55",
+      "variete_id": 2821,
+      "code_variete": "Sifra55"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "SPEEDA 28/55",
+      "variete_id": 59,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "SPUNTA",
+      "variete_id": 51,
+      "code_variete": "STP"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "SPUNTA 28/35",
+      "variete_id": 521,
+      "code_variete": "SPUNTA"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "SPUNTA 28/55",
+      "variete_id": 52,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "SPUNTA 35/35 ",
+      "variete_id": 54,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "SPUNTA 35/55 ",
+      "variete_id": 53,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Topase",
+      "variete_id": 280,
+      "code_variete": "topase"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Topase 28—35 ",
+      "variete_id": 2801,
+      "code_variete": "topase"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Topase 28—55",
+      "variete_id": 2803,
+      "code_variete": "topase"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "Topase 35—55",
+      "variete_id": 2802,
+      "code_variete": "topase"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de pomme de terre",
+      "variete": "UNIVERSA 28/55",
+      "variete_id": 60,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "BG 90-2",
+      "variete_id": 85,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "BR 51-46-5",
+      "variete_id": 97,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "BW 248-1",
+      "variete_id": 95,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "DJ 11-509",
+      "variete_id": 93,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "DJ 12-519",
+      "variete_id": 94,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "DJ 684-D",
+      "variete_id": 92,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "FKR 19",
+      "variete_id": 91,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "FKR 19",
+      "variete_id": 83,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "FKR 1910",
+      "variete_id": 89,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "FKR 45 N",
+      "variete_id": 87,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "IKONG PAO",
+      "variete_id": 103,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "IR 1529-680-3",
+      "variete_id": 106,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "IR 442",
+      "variete_id": 107,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "IR 8",
+      "variete_id": 104,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "ITA 123",
+      "variete_id": 98,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "ITA 150",
+      "variete_id": 88,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "Jaya",
+      "variete_id": 105,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "KH 998",
+      "variete_id": 108,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "KWAN SHE SHUMG",
+      "variete_id": 109,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "NERICA 1",
+      "variete_id": 61,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "NERICA 2",
+      "variete_id": 62,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "NERICA 3",
+      "variete_id": 63,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "NERICA 4",
+      "variete_id": 64,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "NERICA 5",
+      "variete_id": 65,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "NERICA 6",
+      "variete_id": 66,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "NERICA S-19",
+      "variete_id": 67,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "NERICA S-21",
+      "variete_id": 68,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "NERICA S-36",
+      "variete_id": 69,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "NERICA S-44",
+      "variete_id": 70,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "ROK 5",
+      "variete_id": 100,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "SAHEL 108",
+      "variete_id": 71,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "SAHEL 134",
+      "variete_id": 72,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "SAHEL 159",
+      "variete_id": 73,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "SAHEL 177",
+      "variete_id": 74,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "SAHEL 201",
+      "variete_id": 77,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "SAHEL 202",
+      "variete_id": 78,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "SAHEL 208",
+      "variete_id": 75,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "SAHEL 209",
+      "variete_id": 76,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "SAHEL 217",
+      "variete_id": 79,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "SAHEL 222",
+      "variete_id": 80,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "SAHEL 305",
+      "variete_id": 81,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "SAHEL 328",
+      "variete_id": 82,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "TOX 728-1",
+      "variete_id": 99,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "TS2",
+      "variete_id": 86,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "WAR 1",
+      "variete_id": 101,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "WAR 56 50",
+      "variete_id": 90,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "WAR 77-3-2-2",
+      "variete_id": 84,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "WAR 77-3-2-2A",
+      "variete_id": 96,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "Semences de riz",
+      "variete": "WAR 81-2-1-3-2",
+      "variete_id": 102,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "SESAME",
+      "variete": "SÉSAME CERTIFIÉ",
+      "variete_id": 142,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "SORGHO",
+      "variete": "Payenne",
+      "variete_id": 5020,
+      "code_variete": "Payenne"
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "SORGHO",
+      "variete": "SORGHO CERTIFIÉ",
+      "variete_id": 140,
+      "code_variete": ""
+    },
+    {
+      "type_intrant": "Semence",
+      "categorie": "SORGHO",
+      "variete": "SORGHO HYBRIDE",
+      "variete_id": 141,
+      "code_variete": ""
+    }
+  ],
+  "meta": {
+    "totalCommissions": 617,
+    "totalRegions": 14,
+    "totalDepartements": 42,
+    "totalIntrants": 220
+  }
+}
